@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>郭紋利 Lily</title>
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background: #faf6f1;
+  color: #333;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 12px;
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c59d5f;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.hero h2 {
+  color: #c59d5f;
+  margin: 10px 0;
+}
+
+.btn {
+  margin-top: 15px;
+  display: inline-block;
+  padding: 10px 18px;
+  background: #c59d5f;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #a67c3c;
+}
+
+/* SECTION */
+section {
+  padding: 70px 10%;
+}
+
+h2 {
+  border-left: 5px solid #e0d6c8;
+  padding-left: 10px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+/* PROJECT */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #c59d5f;
+  text-decoration: none;
+}
+
+/* SWOT */
+.swot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.swot-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.S { border-left: 5px solid #7fb3d5; }
+.W { border-left: 5px solid #f5b7b1; }
+.O { border-left: 5px solid #82e0aa; }
+.T { border-left: 5px solid #f7dc6f; }
+
+</style>
+</head>
+
+<body>
+
+<!-- 導覽列 -->
+<nav>
+<a href="#about">關於我</a>
+<a href="#skills">專業技能</a>
+<a href="#projects">專題研究</a>
+<a href="#experience">工作經驗</a>
+<a href="#contact">聯絡我</a>
+</nav>
+
+<!-- 首屏 -->
+<section class="hero">
+<h1>郭紋利</h1>
+<h2>行銷 × 數據分析 × 顧客洞察</h2>
+
+<p>
+行銷與管理背景，專注於數據分析與顧客洞察，
+能將資料轉化為行銷決策與策略建議。
+</p>
+
+<a class="btn" href="https://drive.google.com/folderview?id=1nZGWlVLt5um_H8I9wiT3_IcM19cY5KBN" target="_blank">
+查看作品集
+</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>個人簡介</h2>
+<div class="card">
+<p>
+行銷與管理領域人才，專注於數據分析與顧客洞察，
+具備市場資料整理、資料視覺化、消費者行為分析與基礎統計能力。
+熟悉資料整理與分析流程，能從數據中辨識趨勢並轉化為行銷洞察。
+擅長使用 Excel、SPSS、Looker Studio等工具，能透過數據支持行銷決策與策略優化，對數據導向行銷與品牌分析具高度興趣。
+</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>專業技能</h2>
+
+<div class="card">
+<ul>
+<li>數據整理｜將大量數據彙整、分類，便於後續視覺化與統計處理</li>
+<li>數據分析｜將資料進行基礎統計分析，從數據中分析消費者行為</li>
+<li>市場分析｜透過資料蒐集與分析，理解市場趨勢與競爭環境</li>
+<li>資料視覺化｜運用圖表呈現數據結果，提升資訊傳達與理解效率</li>
+<li>顧客洞察｜分析消費者行為與偏好，協助理解顧客需求與決策因素</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>擅長工具</h3>
+<ul>
+<li>EXCEL｜數據整理、資料視覺化</li>
+<li>SPSS｜數據分析、市場分析</li>
+<li>LOOKER STUDIO｜資料視覺化</li>
+<li>Canva｜影片剪輯、資料視覺化</li>
+</ul>
+</div>
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+<h2>專題研究</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>消費者對獨立品牌與連鎖品牌購買意願之比較研究—以蛋糕為例</h3>
+<p>探討消費者對產品創新性與購買便利性的重視程度，對獨立品牌品牌偏好之影響</p>
+<ul>
+<li>進行問卷資料分析並整理研究結果</li>
+<li>針對蛋糕產業市場提出行銷建議</li>
+</ul>
+<a href="https://drive.google.com/folderview?id=1nZGWlVLt5um_H8I9wiT3_IcM19cY5KBN" target="_blank">
+查看研究報告與其他作品 →
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<h2>工作經驗</h2>
+
+<div class="card">
+<h3>東方線上股份有限公司｜集團行銷部（2025.06 – 至今）</h3>
+<ul>
+<li>整理與視覺化統計數據</li>
+<li>製作公司社群貼文與介紹影片</li>
+<li>蒐集外部資料，支援研討會進行</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>管理部、資訊部（2024.08）</h3>
+<ul>
+<li>文件整理與資料建檔</li>
+<li>檢查與修正超過10萬筆資料</li>
+<li>優化資料結構與可用性</li>
+</ul>
+</div>
+
+</section>
+
+<!-- SWOT -->
+<section>
+<h2>我的SWOT 分析</h2>
+
+<div class="swot">
+<div class="swot-box S"><strong>優勢</strong><br>行銷背景結合數據分析能力，具市場研究經驗</div>
+<div class="swot-box W"><strong>待加強</strong><br>獨立分析與專案經驗仍在累積</div>
+<div class="swot-box O"><strong>機會</strong><br>數據導向行銷與跨領域人才需求提升</div>
+<div class="swot-box T"><strong>挑戰</strong><br>需強化工具深度與實務分析能力</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>聯絡方式</h2>
+<div class="card">
+<p>Email：921102lily@gmail.com</p>
+<p>電話：0976-188-723</p>
+<p>地點：台北市</p>
+</div>
+</section>
+
+</body>
+</html>
